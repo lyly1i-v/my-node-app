@@ -1,0 +1,24 @@
+Отчет синхронизации source_3 <-> backup_3
+Дата: 2026-12-02T06:37:06.701Z
+Совпадают по размеру: 12
+Изменены (в т.ч. из-за сжатия пробелов): 18
+  ~ file_1.txt (source: 2370000 байт, backup: 2070009 байт)
+  ~ file_13.txt (source: 67 байт, backup: 59 байт)
+  ~ file_14.js (source: 67 байт, backup: 59 байт)
+  ~ file_15.json (source: 58 байт, backup: 52 байт)
+  ~ file_19.txt (source: 67 байт, backup: 59 байт)
+  ~ file_2.js (source: 65 байт, backup: 57 байт)
+  ~ file_20.js (source: 67 байт, backup: 59 байт)
+  ~ file_3.json (source: 57 байт, backup: 51 байт)
+  ~ file_7.txt (source: 65 байт, backup: 57 байт)
+  ~ file_8.js (source: 65 байт, backup: 57 байт)
+  ~ file_9.json (source: 57 байт, backup: 51 байт)
+  ~ manifest.json (source: 2503 байт, backup: 1890 байт)
+  ~ subfolder_1/sub_1_1.txt (source: 51 байт, backup: 43 байт)
+  ~ subfolder_1/sub_1_2.js (source: 51 байт, backup: 43 байт)
+  ~ subfolder_2/sub_2_1.txt (source: 51 байт, backup: 43 байт)
+  ~ subfolder_2/sub_2_2.js (source: 51 байт, backup: 43 байт)
+  ~ subfolder_3/sub_3_1.txt (source: 51 байт, backup: 43 байт)
+  ~ subfolder_3/sub_3_2.js (source: 51 байт, backup: 43 байт)
+Добавлены (нет в backup): 0
+Удалены (лишние в backup): 0

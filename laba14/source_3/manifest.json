@@ -1,0 +1,151 @@
+{
+  "variant": 3,
+  "totalFiles": 29,
+  "files": [
+    {
+      "path": "file_1.txt",
+      "size": 2370000,
+      "ext": ".txt"
+    },
+    {
+      "path": "file_2.js",
+      "size": 65,
+      "ext": ".js"
+    },
+    {
+      "path": "file_3.json",
+      "size": 57,
+      "ext": ".json"
+    },
+    {
+      "path": "file_4.jpg",
+      "size": 9216,
+      "ext": ".jpg"
+    },
+    {
+      "path": "file_5.png",
+      "size": 10240,
+      "ext": ".png"
+    },
+    {
+      "path": "file_6.gif",
+      "size": 11264,
+      "ext": ".gif"
+    },
+    {
+      "path": "file_7.txt",
+      "size": 65,
+      "ext": ".txt"
+    },
+    {
+      "path": "file_8.js",
+      "size": 65,
+      "ext": ".js"
+    },
+    {
+      "path": "file_9.json",
+      "size": 57,
+      "ext": ".json"
+    },
+    {
+      "path": "file_10.jpg",
+      "size": 15360,
+      "ext": ".jpg"
+    },
+    {
+      "path": "file_11.png",
+      "size": 16384,
+      "ext": ".png"
+    },
+    {
+      "path": "file_12.gif",
+      "size": 17408,
+      "ext": ".gif"
+    },
+    {
+      "path": "file_13.txt",
+      "size": 67,
+      "ext": ".txt"
+    },
+    {
+      "path": "file_14.js",
+      "size": 67,
+      "ext": ".js"
+    },
+    {
+      "path": "file_15.json",
+      "size": 58,
+      "ext": ".json"
+    },
+    {
+      "path": "file_16.jpg",
+      "size": 21504,
+      "ext": ".jpg"
+    },
+    {
+      "path": "file_17.png",
+      "size": 22528,
+      "ext": ".png"
+    },
+    {
+      "path": "file_18.gif",
+      "size": 23552,
+      "ext": ".gif"
+    },
+    {
+      "path": "file_19.txt",
+      "size": 67,
+      "ext": ".txt"
+    },
+    {
+      "path": "file_20.js",
+      "size": 67,
+      "ext": ".js"
+    },
+    {
+      "path": "subfolder_1/sub_1_1.txt",
+      "size": 51,
+      "ext": ".txt"
+    },
+    {
+      "path": "subfolder_1/sub_1_2.js",
+      "size": 51,
+      "ext": ".js"
+    },
+    {
+      "path": "subfolder_1/sub_1_3.png",
+      "size": 2048,
+      "ext": ".png"
+    },
+    {
+      "path": "subfolder_2/sub_2_1.txt",
+      "size": 51,
+      "ext": ".txt"
+    },
+    {
+      "path": "subfolder_2/sub_2_2.js",
+      "size": 51,
+      "ext": ".js"
+    },
+    {
+      "path": "subfolder_2/sub_2_3.png",
+      "size": 2048,
+      "ext": ".png"
+    },
+    {
+      "path": "subfolder_3/sub_3_1.txt",
+      "size": 51,
+      "ext": ".txt"
+    },
+    {
+      "path": "subfolder_3/sub_3_2.js",
+      "size": 51,
+      "ext": ".js"
+    },
+    {
+      "path": "subfolder_3/sub_3_3.png",
+      "size": 2048,
+      "ext": ".png"
+    }
+  ]
+}

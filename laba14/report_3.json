@@ -1,0 +1,85 @@
+{
+  "variant": 3,
+  "analyzedDirectory": ".",
+  "generatedAt": "2026-12-02T06:35:44.840Z",
+  "totalFolders": 11,
+  "totalFiles": 17,
+  "ignoredFilesOver10MB": 0,
+  "totalSizeBytes": 23766,
+  "totalSizeKB": 23.21,
+  "totalSizeMB": 0.0227,
+  "extensions": {
+    ".txt": {
+      "count": 12,
+      "totalSize": 995
+    },
+    ".js": {
+      "count": 5,
+      "totalSize": 22771
+    }
+  },
+  "top5Largest": [
+    {
+      "name": "task5.js",
+      "path": "./task5.js",
+      "size": 8287,
+      "ext": ".js"
+    },
+    {
+      "name": "task4.js",
+      "path": "./task4.js",
+      "size": 4687,
+      "ext": ".js"
+    },
+    {
+      "name": "task3.js",
+      "path": "./task3.js",
+      "size": 4241,
+      "ext": ".js"
+    },
+    {
+      "name": "task2.js",
+      "path": "./task2.js",
+      "size": 3426,
+      "ext": ".js"
+    },
+    {
+      "name": "task1.js",
+      "path": "./task1.js",
+      "size": 2130,
+      "ext": ".js"
+    }
+  ],
+  "top5Smallest": [
+    {
+      "name": "info.txt",
+      "path": "./project_3/data/info.txt",
+      "size": 24,
+      "ext": ".txt"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_3/data/input/info.txt",
+      "size": 28,
+      "ext": ".txt"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_3/data/results/info.txt",
+      "size": 30,
+      "ext": ".txt"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_3/src/info.txt",
+      "size": 39,
+      "ext": ".txt"
+    },
+    {
+      "name": "info.txt",
+      "path": "./project_3/src/utils/info.txt",
+      "size": 46,
+      "ext": ".txt"
+    }
+  ]
+}
