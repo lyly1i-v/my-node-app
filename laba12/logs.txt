@@ -1,0 +1,6 @@
+[2026-11-30T20:49:47.611Z] server:started: Порт 3000
+[2026-11-30T20:49:53.112Z] request:received: {"url":"/","method":"GET"}
+[2026-11-30T20:49:53.262Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-11-30T20:50:00.203Z] request:received: {"url":"/","method":"GET"}
+[2026-11-30T20:50:00.290Z] request:received: {"url":"/favicon.ico","method":"GET"}
+[2026-11-30T20:50:06.295Z] server:stopped: Сервер остановлен
