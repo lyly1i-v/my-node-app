@@ -1,0 +1,17 @@
+const { EventEmitter } = require('node:events');
+const events = new EventEmitter();
+let persistent = 0;
+let single = 0;
+events.on('tick', n => console.log('on', n, ++persistent));
+events.once('tick', n => console.log('once', n, ++single));
+for (let n = 1; n <= 3; n++) events.emit('tick', n);
+const second = () => console.log('2. Second listener');
+events.addListener('ordered', () => console.log('1. Group 478'));
+events.addListener('ordered', second);
+events.on('ordered', () => console.log('3. Third listener'));
+events.emit('ordered');
+console.log('Listeners:', events.listeners('ordered'), events.listenerCount('ordered'));
+events.removeListener('ordered', second);
+console.log('After removeListener:', events.listenerCount('ordered'));
+events.removeAllListeners('ordered');
+console.log('After removeAllListeners:', events.listenerCount('ordered'));
