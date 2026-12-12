@@ -1,0 +1,31 @@
+name: Lab 24
+on:
+  push:
+    paths: ["laba24/**", ".github/workflows/lab24.yml"]
+  pull_request:
+    paths: ["laba24/**", ".github/workflows/lab24.yml"]
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: laba24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: laba24/package-lock.json
+      - run: npm ci
+      - name: Start MongoDB replica set
+        run: |
+          docker run -d --name lab-mongo -p 127.0.0.1:27017:27017 mongo:8.0 mongod --replSet rs0 --bind_ip_all
+          timeout 45 bash -c 'until docker exec lab-mongo mongosh --quiet --eval "db.adminCommand({ping:1})"; do sleep 2; done'
+          docker exec lab-mongo mongosh --quiet --eval 'rs.initiate({_id:"rs0",members:[{_id:0,host:"127.0.0.1:27017"}]})'
+          timeout 45 bash -c 'until docker exec lab-mongo mongosh --quiet --eval "if (!db.hello().isWritablePrimary) quit(1)"; do sleep 2; done'
+      - name: Check JavaScript syntax
+        run: find . -path ./node_modules -prune -o -name '*.js' -type f -print0 | xargs -0 -r -n 1 node --check
+      - run: npm run coverage
+      - name: Build container
+        run: docker build -t group-478-users .

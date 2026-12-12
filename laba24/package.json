@@ -1,0 +1,22 @@
+{
+  "name": "lab24-group-478",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "coverage": "node --experimental-test-coverage --test-coverage-lines=80 --test",
+    "seed-admin": "node seed-admin.js"
+  },
+  "dependencies": {
+    "@koa/cors": "5.0.0",
+    "@koa/router": "15.7.1",
+    "bcryptjs": "3.0.3",
+    "dotenv": "18.0.10",
+    "joi": "18.3.2",
+    "jsonwebtoken": "9.0.3",
+    "koa": "3.3.0",
+    "koa-bodyparser": "4.4.1",
+    "mongodb": "7.10.0",
+    "ws": "8.23.2"
+  }
+}
